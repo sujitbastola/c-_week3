@@ -1,0 +1,14 @@
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/bin/Debug/net10.0/week3_workshop
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/bin/Debug/net10.0/week3_workshop.deps.json
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/bin/Debug/net10.0/week3_workshop.runtimeconfig.json
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/bin/Debug/net10.0/week3_workshop.dll
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/bin/Debug/net10.0/week3_workshop.pdb
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/obj/Debug/net10.0/week3_workshop.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/obj/Debug/net10.0/week3_workshop.AssemblyInfoInputs.cache
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/obj/Debug/net10.0/week3_workshop.AssemblyInfo.cs
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/obj/Debug/net10.0/week3_workshop.csproj.CoreCompileInputs.cache
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/obj/Debug/net10.0/week3_workshop.dll
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/obj/Debug/net10.0/refint/week3_workshop.dll
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/obj/Debug/net10.0/week3_workshop.pdb
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/obj/Debug/net10.0/week3_workshop.genruntimeconfig.cache
+/Users/mac/Desktop/year 3/c#/week3/week3_workshop/obj/Debug/net10.0/ref/week3_workshop.dll
